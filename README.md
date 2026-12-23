@@ -32,4 +32,7 @@ A prototype robotic arm control system I made for my A Level Computer Science co
 
 ## Author
 Zain Shamsee
+
 Student at King's College London studying Natural Sciences BSc
+
+www.linkedin.com/in/zain-shamsee-0a1b3b379
